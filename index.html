@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GUFF – Vintage Chairs</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Correct single model-viewer import -->
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="topnav">
+  <div class="topnav-container">
+    <h1>GUFF</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#chairs">Chairs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO SECTION WITH IMAGE -->
+<section id="hero" class="hero-header">
+  <img src="public/vintageheader.jpg" class="hero-image" alt="Vintage Header">
+  <div class="hero-text">
+    <h2>Timeless Vintage Chairs</h2>
+    <p>Where craftsmanship meets history.</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about">
+  <h2>About GUFF</h2>
+  <p>
+    GUFF curates classic vintage chairs, each selected for its story,
+    craftsmanship, and timeless aesthetic. We celebrate design history through
+    carefully preserved digital 3D experiences.
+  </p>
+</section>
+
+<!-- CHAIRS -->
+<section id="chairs" class="section chairs">
+  <h2>Vintage Chair Collection</h2>
+
+  <div class="chair-gallery">
+    <div class="chair-item">
+      <model-viewer src="public/chair1.glb" alt="Classic Walnut Lounge Chair" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+      <p>Classic Walnut Lounge Chair</p>
+    </div>
+    <div class="chair-item">
+      <model-viewer src="public/chair2.glb" alt="Mid-Century Modern Armchair" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+      <p>Mid-Century Modern Armchair</p>
+    </div>
+    <div class="chair-item">
+      <model-viewer src="public/chair3.glb" alt="Retro Oak Reading Chair" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+      <p>Retro Oak Reading Chair</p>
+    </div>
+    <div class="chair-item">
+      <model-viewer src="public/chair4.glb" alt="Maple Wood Accent Chair" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+      <p>Maple Wood Accent Chair</p>
+    </div>
+    <div class="chair-item">
+      <model-viewer src="public/chair5.glb" alt="Vintage Carved Armchair" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+      <p>Vintage Carved Armchair</p>
+    </div>
+    <div class="chair-item">
+      <model-viewer src="public/chair6.glb" alt="1960s Leather Lounge Seat" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+      <p>1960s Leather Lounge Seat</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <h2>Contact</h2>
+  <p>Email: hello@guffvintage.com</p>
+  <p>Instagram: @guff.vintage</p>
+</section>
+
+<footer>
+  <p>© 2025 GUFF Vintage</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

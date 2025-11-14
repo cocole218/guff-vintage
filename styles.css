@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background: #f3eee7;
+  color: #3c2f27;
+  scroll-padding-top: 100px; /* fix for fixed nav */
+}
+
+/* NAVIGATION */
+.topnav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(232, 223, 214, 0.95);
+  padding: 15px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.topnav-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topnav nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #3c2f27;
+  font-weight: bold;
+  transition: opacity .2s;
+}
+
+.topnav nav a:hover {
+  opacity: 0.6;
+}
+
+/* HERO HEADER */
+.hero-header {
+  position: relative;
+  margin-top: 80px; /* offset for fixed nav */
+}
+
+.hero-image {
+  width: 100%;
+  height: 90vh; /* taller hero image */
+  object-fit: cover;
+  filter: brightness(65%);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+.hero-text h2 {
+  font-size: 3.5rem;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+.hero-text p {
+  font-size: 1.3rem;
+}
+
+/* SECTIONS */
+.section {
+  padding: 120px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* CHAIRS GRID */
+.chair-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+  gap: 40px;
+  margin-top: 40px;
+}
+
+model-viewer {
+  width: 100%;
+  height: 300px;
+  background: #dcd2c8;
+  border-radius: 8px;
+}
+
+/* CONTACT */
+#contact {
+  padding-bottom: 200px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px;
+  background: #e8dfd6;
+  margin: 0 auto;
+}
